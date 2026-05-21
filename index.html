@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>API Pets</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="top">
+                <h1 class="nome_pet-h1">PetCare+</h1>
+                <button onclick="abrirModalAdicionar()" class="botao-normal">Adicionar Pet</button>
+            </div>
+
+            <table class="tabela" id="table">
+                <tr>
+                    <th>ID</th>
+                    <th>Nome do Pet</th>
+                    <th>Tipo de Pet</th>
+                    <th>Nome do Dono</th>
+                    <th>Telefone</th>
+                </tr>
+                <tbody id="tabelaPets"></tbody>
+            </table>
+
+    <div class="modal" id="modalAdicionar">
+        <img class="mascote3" src="./img/mascote3.png">
+
+    <label>Nome do Pet</label>
+    <input id="nome_petAdd">
+
+    <label>Tipo de Pet</label>
+    <input id="tipo_petAdd">
+
+    <label>Nome do Dono</label>
+    <input id="nome_donoAdd">
+
+    <label>Telefone</label>
+    <input id="telefoneAdd">
+
+    <div class="botoes-tela">
+    <button onclick="fecharModal('modalAdicionar')" class="cancelar">Cancelar</button>
+    <button onclick="adicionarPet()" class="botao-normal">Salvar</button>
+    </div>
+    </div>
+
+   
+
+    <div class="modal" id="modalEditar">
+        <img class="mascote2" src="./img/mascote2.png">
+
+        <input id="idEdit" hidden>
+
+        <label>Nome do Pet</label>
+        <input id="nome_petEdit">
+
+        <label>Tipo de Pet</label>
+        <input id="tipo_petEdit">
+        
+        <label>Nome do Dono</label>
+        <input id="nome_donoEdit">
+
+        <label>Telefone</label>
+        <input id="telefoneEdit">
+        <div class="botoes-tela">
+            <button onclick="fecharModal('modalEditar')" class="cancelar">Cancelar</button>
+            <button onclick="editarPet()" class="botao-normal">Atualizar</button>
+        </div>
+    </div>
+
+    <img class="mascote" src="./img/mascote.png">
+
+    <script src="script.js"></script>
+
+</div>
+</div>
+    
+</body>
+</html>

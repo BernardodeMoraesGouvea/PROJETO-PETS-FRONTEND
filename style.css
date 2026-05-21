@@ -1,0 +1,134 @@
+.container{
+    max-width: 900px;
+    margin: auto;
+}
+
+th,td{
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+th{
+    background: #d7830d;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+.nome_pet-h1{
+    justify-content: center;
+    text-align: center;
+    margin: 3vh 20vh 1vh 20vh;
+    font-size: 4vh;
+    color: rgb(222, 110, 12);
+    font-style: italic;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgb(136, 79, 15);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: cursive;
+    font-weight: 100;
+}
+
+body{
+    background: linear-gradient(135deg, #794306, #eb8f25, #ff9822);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+button{
+    background: linear-gradient(rgb(222, 110, 12));
+  color: white;
+  border: 5px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: cursive;
+  border-style: double;
+
+}
+
+.modal-content{
+    background: white;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal{
+    color: rgb(255, 255, 255);
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    flex-direction: column;
+    font-size: x-large;
+    font-family: cursive;
+    font-weight: 900;
+    background: linear-gradient(135deg, #794306, #eb8f25, #ff9822);
+}
+
+input{
+    width: 30vh;
+    height: 3vh;
+    border-radius: 15px;
+    border-width: 10px;
+    border-color: #e08712;
+    border-style: ridge;
+}
+
+.mascote{
+    width: 100vh;
+    margin-left: -30px;
+}
+
+.mascote2{
+    width: 50vh;
+    margin-left: 22vh;
+    margin-top: -30px;
+}
+
+.mascote3{
+    width: 50vh;
+    margin-left: 12vh;
+    margin-top: -30px;
+}
+
+label{
+    background-color: #bb630c;
+    border-radius: 15px;
+    border-width: 5px;
+    width: 15vh;
+    border-style: double;
+}
